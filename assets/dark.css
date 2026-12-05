@@ -1,0 +1,29 @@
+:root{ --bg:#0E1912; --surface:#16251B; --surface-2:#1C2E22; --ink:#E6EEDF; --muted:#A3B8A7; --line:#2A4132; }
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"]{ background:var(--bg) !important; color:var(--ink) !important; }
+[data-testid="stHeader"]{ background:rgba(14,25,18,.85) !important; }
+[data-testid="stSidebar"], [data-testid="stSidebar"] > div{ background:var(--surface) !important; }
+.stApp h1, .stApp h2, .stApp h3, .stApp h4, .stApp h5, .stApp h6, .stApp p, .stApp li, .stApp label, .stApp strong,
+.stApp [data-testid="stMarkdownContainer"] p, .stApp [data-testid="stWidgetLabel"] p, .stApp [data-testid="stMetricLabel"] p,
+.stApp [data-testid="stMetricValue"], .stApp [data-testid="stRadio"] p, .stApp [data-testid="stCheckbox"] p,
+.stApp [data-testid="stToggle"] p, .stApp summary p, .stApp [data-testid="stFileUploader"] small, .stApp td, .stApp th{ color:var(--ink) !important; }
+.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] p{ color:var(--muted) !important; }
+.stApp input, .stApp textarea, .stApp [data-baseweb="select"] > div, .stApp [data-baseweb="input"], .stApp [data-baseweb="base-input"], .stApp [data-testid="stNumberInput"] button{
+  background:var(--surface-2) !important; color:var(--ink) !important; border-color:var(--line) !important; }
+.stApp [data-baseweb="select"] *{ color:var(--ink) !important; }
+[data-baseweb="popover"] > div, [data-baseweb="popover"] ul, [data-baseweb="menu"]{ background:var(--surface) !important; }
+[data-baseweb="popover"] li, [data-baseweb="popover"] li *{ color:var(--ink) !important; background:transparent !important; }
+[data-baseweb="popover"] li:hover{ background:var(--surface-2) !important; }
+[data-testid="stMetric"], [data-testid="stForm"], [data-testid="stExpander"] details, [data-testid="stFileUploaderDropzone"]{
+  background:var(--surface) !important; border-color:var(--line) !important; }
+[data-baseweb="tab"]{ color:var(--muted) !important; background:transparent !important; }
+[data-baseweb="tab"][aria-selected="true"]{ color:var(--ink) !important; }
+.stApp .stButton > button:not([kind="primary"]), .stApp .stDownloadButton > button:not([kind="primary"]){
+  background:var(--surface-2) !important; color:var(--ink) !important; border-color:var(--line) !important; }
+.stApp .stButton > button:not([kind="primary"]) p, .stApp .stDownloadButton > button:not([kind="primary"]) p{ color:var(--ink) !important; }
+.stApp .stButton > button[kind="primary"] p, .stApp [data-testid="stFormSubmitButton"] button p{ color:#fff !important; }
+[data-testid="stDataFrame"]{ filter:invert(.92) hue-rotate(180deg); }
+.stApp .ag-chip.ok{ background:#244A2E; color:#CDEBC4 !important; }
+.stApp .ag-chip.warn{ background:#4D3C12; color:#F6DB9A !important; }
+.stApp .ag-chip.bad{ background:#4F2219; color:#F3C2B8 !important; }
+.stApp .ag-stat .v, .stApp .ag-result .pct{ color:#9AD58F !important; }
+.stApp a{ color:#9AD58F !important; }
